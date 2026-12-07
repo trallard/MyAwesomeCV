@@ -2,12 +2,13 @@
 
 LaTeX source for my CV, built on the [Awesome CV](https://github.com/posquit0/Awesome-CV) template.
 
-Since I wear a lot of hats 🎩 the CV comes in three variants that share most of their content:
+Since I wear a lot of hats 🎩 the CV comes in four variants that share most of their content:
 
 | Variant | Focus | Main file | Output |
 | --- | --- | --- | --- |
 | DevRel | Community/leadership-forward: communities, advocacy, ecosystem growth | `cv-devrel.tex` | `cv-pdfs/Tania_Allard_CV_DevRel.pdf` |
 | SWE | Builder-forward: software engineering, scientific computing and research tools | `cv-swe.tex` | `cv-pdfs/Tania_Allard_CV_SWE.pdf` |
+| SWE-Lead | Engineering-leadership-forward: OSPO and open source programme roles | `cv-swe-lead.tex` | `cv-pdfs/Tania_Allard_CV_SWE-Lead.pdf` |
 | Research | Research-forward: PhD and technical leadership first | `cv-research.tex` | `cv-pdfs/Tania_Allard_CV_Research.pdf` |
 
 ## Building 🏗️
@@ -15,8 +16,8 @@ Since I wear a lot of hats 🎩 the CV comes in three variants that share most o
 Requires a TeX distribution with XeLaTeX and `latexmk` (for example MacTeX or TeX Live).
 
 ```bash
-make cvs        # build all three variants
-make devrel     # or build one: devrel, swe, research
+make cvs        # build all four variants
+make devrel     # or build one: devrel, swe, swe-lead, research
 make letter     # build the cover letter (see below)
 make clean      # remove the build/ folder
 ```
@@ -38,6 +39,7 @@ Everything in `letters/` except `example.tex` is ignored by git. Without a `lett
 cv-common.tex          layout, colours, contact details, footer (all variants)
 cv-devrel.tex          headline and section order for each variant
 cv-swe.tex
+cv-swe-lead.tex
 cv-research.tex
 cv-sections/
   shared/              identical in every variant
@@ -47,6 +49,7 @@ cv-sections/
     experience-*.tex     General experience items
   devrel/              summary, speaking, experience (DevRel only)
   swe/                 summary, experience (SWE; experience also used by Research)
+  swe-lead/            summary, experience (SWE-Lead only)
   research/            summary (Research only)
 cv-pdfs/               built PDFs, plus older archived CVs
 cover-letter.tex       cover letter frame
